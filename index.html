@@ -1,12 +1,16 @@
 <!DOCTYPE html>
-<html lang="en"><head>
+<html lang="en">
+
+<head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- Primary SEO -->
   <title>Ketron Labs — Agentic Code Editor with Pilot Mode &amp; Ovius Browser | Free Developer Tools</title>
-  <meta name="description" content="Ketron Labs builds free, lightweight developer tools made in India. Download Ketron Code Editor — a local-first Agentic IDE featuring Pilot Mode to autonomously write, edit, run, and test code — and Ovius Browser, a privacy-first browser with built-in ad blocking. 100% free, no accounts needed.">
-  <meta name="keywords" content="Ketron Code Editor, download Ketron Code Editor, Ketron Code Editor download, KC Editor, download KC Editor, KC Editor download, Ovius Browser, download Ovius Browser, Ovius Browser download, Ketron Labs, KetronLabs, agentic code editor, Pilot Mode, AI agent code editor, autonomous coding editor, free code editor, AI code editor, lightweight IDE, Python editor, privacy browser, developer tools India, free IDE, Ketron">
+  <meta name="description"
+    content="Ketron Labs builds free, lightweight developer tools made in India. Download Ketron Code Editor — a local-first Agentic IDE featuring Pilot Mode to autonomously write, edit, run, and test code — and Ovius Browser, a privacy-first browser with built-in ad blocking. 100% free, no accounts needed. Now live: Rihora, a smart QR-based dining system for restaurants (rihora.in).">
+  <meta name="keywords"
+    content="Ketron Code Editor, download Ketron Code Editor, Ketron Code Editor download, KC Editor, download KC Editor, KC Editor download, Ovius Browser, download Ovius Browser, Ovius Browser download, Ketron Labs, KetronLabs, agentic code editor, Pilot Mode, AI agent code editor, autonomous coding editor, free code editor, AI code editor, lightweight IDE, Python editor, privacy browser, developer tools India, free IDE, Ketron, Rihora, QR menu for restaurants, QR based dining system, restaurant ordering SaaS">
   <meta name="author" content="Rithish S — Ketron Labs">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#3B82F6">
@@ -14,7 +18,8 @@
   <!-- Open Graph / Social -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Ketron Labs — Free Developer Tools | Agentic Code Editor &amp; Ovius Browser">
-  <meta property="og:description" content="Download Ketron Code Editor and Ovius Browser — free, lightweight developer tools. Enable Pilot Mode to let the editor autonomously write, run, and test code.">
+  <meta property="og:description"
+    content="Download Ketron Code Editor and Ovius Browser — free, lightweight developer tools. Enable Pilot Mode to let the editor autonomously write, run, and test code.">
   <meta property="og:image" content="favicon.png">
   <meta property="og:url" content="https://ketronlabs.com">
   <meta property="og:site_name" content="Ketron Labs">
@@ -22,7 +27,8 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Ketron Labs — Agentic Code Editor &amp; Ovius Browser">
-  <meta name="twitter:description" content="Free, lightweight developer tools — Agentic Code Editor with Pilot Mode and privacy-first browser. Download now from Ketron Labs.">
+  <meta name="twitter:description"
+    content="Free, lightweight developer tools — Agentic Code Editor with Pilot Mode and privacy-first browser. Download now from Ketron Labs.">
   <meta name="twitter:image" content="favicon.png">
 
   <!-- Favicon -->
@@ -31,7 +37,9 @@
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap"
+    rel="stylesheet">
 
   <style>
     /* ── RESET & VARIABLES ── */
@@ -1118,332 +1126,369 @@
       font-family: var(--font-mono);
     }
 
-    /* ── OVI MEMORY COMING SOON SECTION ── */
-    .ovi-memory-section {
-      background: linear-gradient(180deg, #000000 0%, #040404 100%);
-      overflow: hidden;
+    /* ── RIHORA LAUNCH SECTION ── */
+    :root {
+      --rh-orange: #FF6B00;
+      --rh-orange-2: #FF8A3D;
+      --rh-brown: #3B1308;
     }
 
-    .om-logo-wrap {
-      display: flex;
-      justify-content: center;
-      margin-bottom: 24px;
-    }
-
-    .om-logo {
-      height: 72px;
-      width: auto;
-      filter: drop-shadow(0 0 20px rgba(168, 85, 247, 0.4));
-      animation: logoGlow 4s ease-in-out infinite alternate;
-    }
-
-    @keyframes logoGlow {
-      0% {
-        filter: drop-shadow(0 0 15px rgba(168, 85, 247, 0.3));
-      }
-
-      100% {
-        filter: drop-shadow(0 0 35px rgba(0, 217, 255, 0.5));
-      }
-    }
-
-    .coming-soon-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-family: var(--font-mono);
-      font-size: 0.65rem;
-      letter-spacing: 0.15em;
-      color: #C084FC;
-      border: 1px solid rgba(168, 85, 247, 0.25);
-      background: rgba(168, 85, 247, 0.08);
-      padding: 4px 12px;
-      border-radius: 100px;
-      margin-bottom: 20px;
-    }
-
-    /* Comparison grid */
-    .compare-container {
-      margin-top: 60px;
-    }
-
-    .compare-grid {
-      display: grid;
-      grid-template-columns: 1fr auto 1fr;
-      gap: 30px;
-      align-items: center;
-    }
-
-    .compare-card {
-      background: rgba(9, 9, 9, 0.5);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 40px;
-      backdrop-filter: blur(12px);
-      min-height: 320px;
-    }
-
-    .compare-card.premium-new {
-      background: rgba(168, 85, 247, 0.04);
-      border-color: rgba(168, 85, 247, 0.25);
-      box-shadow: 0 20px 50px rgba(168, 85, 247, 0.06);
-    }
-
-    .compare-title {
-      font-family: var(--font-display);
-      font-size: 1.15rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--text-secondary);
-      margin-bottom: 24px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .premium-new .compare-title {
-      color: #D8B4FE;
-    }
-
-    .compare-title img {
-      height: 20px;
-      width: auto;
-    }
-
-    .compare-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
-
-    .compare-list li {
-      font-size: 0.88rem;
-      display: flex;
-      gap: 12px;
-      align-items: flex-start;
-      line-height: 1.5;
-    }
-
-    .compare-list li span {
-      flex-shrink: 0;
-      margin-top: 2px;
-    }
-
-    .compare-vs {
-      width: 48px;
-      height: 48px;
-      border-radius: 50%;
-      background: #000;
-      border: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      font-weight: bold;
-      color: var(--text-secondary);
-    }
-
-    /* Philosophy Card */
-    .philosophy-wrap {
-      margin-top: 80px;
-      display: flex;
-      justify-content: center;
-    }
-
-    .philosophy-box {
-      max-width: 800px;
-      text-align: center;
-      background: rgba(255, 255, 255, 0.01);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 48px;
-      position: relative;
-    }
-
-    .philosophy-box p {
-      font-size: 1.1rem;
-      line-height: 1.8;
-      color: var(--text-secondary);
-      margin-bottom: 24px;
-    }
-
-    .philosophy-quote {
-      font-family: var(--font-mono);
-      font-style: italic;
-      font-size: 0.9rem;
-      color: #A855F7;
-      border-left: 2px solid #A855F7;
-      padding-left: 20px;
-      text-align: left;
-      max-width: 600px;
-      margin: 0 auto;
-    }
-
-    /* Timeline Roadmap */
-    .roadmap-container {
-      margin-top: 80px;
-    }
-
-    .roadmap-timeline {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 30px;
-      position: relative;
-    }
-
-    .roadmap-line {
-      position: absolute;
-      top: 22px;
-      left: 10%;
-      right: 10%;
-      height: 1px;
-      background: linear-gradient(90deg, rgba(168, 85, 247, 0.3), rgba(0, 217, 255, 0.3));
-      z-index: 1;
-    }
-
-    .roadmap-step {
+    .launch-strip {
       position: relative;
       z-index: 2;
       display: flex;
-      flex-direction: column;
+      justify-content: center;
+      padding: 0 20px;
+      margin: -10px 0 40px;
+    }
+
+    .launch-strip a {
+      display: inline-flex;
       align-items: center;
+      gap: 12px;
+      padding: 10px 22px;
+      border-radius: 100px;
+      background: rgba(255, 107, 0, 0.08);
+      border: 1px solid rgba(255, 107, 0, 0.35);
+      color: var(--text-primary);
+      font-size: 0.88rem;
+      transition: all 0.3s ease;
     }
 
-    .roadmap-dot {
-      width: 12px;
-      height: 12px;
+    .launch-strip a:hover {
+      background: rgba(255, 107, 0, 0.16);
+      box-shadow: 0 0 25px rgba(255, 107, 0, 0.3);
+      transform: translateY(-2px);
+    }
+
+    .launch-strip strong {
+      color: var(--rh-orange-2);
+    }
+
+    .rh-live-dot {
+      width: 8px;
+      height: 8px;
       border-radius: 50%;
-      background: var(--border);
-      margin-bottom: 20px;
+      background: #22C55E;
+      box-shadow: 0 0 10px #22C55E;
+      animation: rhPulse 1.6s ease-in-out infinite;
+      flex-shrink: 0;
+    }
+
+    @keyframes rhPulse {
+
+      0%,
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      50% {
+        opacity: 0.45;
+        transform: scale(0.8);
+      }
+    }
+
+    .nav-new-tag {
+      display: inline-block;
+      margin-left: 6px;
+      padding: 1px 6px;
+      border-radius: 6px;
+      font-size: 0.6rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      background: var(--rh-orange);
+      color: #000;
+      vertical-align: middle;
+    }
+
+    .rihora-section {
+      background: linear-gradient(180deg, #000000 0%, #0b0502 100%);
+      overflow: hidden;
       position: relative;
-      border: 2px solid #000;
     }
 
-    .roadmap-step.active .roadmap-dot {
-      background: #A855F7;
-      box-shadow: 0 0 15px #A855F7;
+    .rihora-section::before {
+      content: "";
+      position: absolute;
+      top: -180px;
+      left: 50%;
+      width: 900px;
+      height: 520px;
+      transform: translateX(-50%);
+      background: radial-gradient(ellipse, rgba(255, 107, 0, 0.14) 0%, transparent 70%);
+      pointer-events: none;
     }
 
-    .roadmap-step.next .roadmap-dot {
-      background: var(--accent-cyan);
-      box-shadow: 0 0 15px var(--accent-cyan);
+    .rh-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 18px;
+      border-radius: 100px;
+      background: rgba(34, 197, 94, 0.08);
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      color: #4ADE80;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
     }
 
-    .roadmap-card {
+    .rh-logo-card {
+      display: inline-block;
+      background: #FFFFFF;
+      border-radius: 24px;
+      padding: 22px 40px;
+      margin: 28px 0 22px;
+      box-shadow: 0 0 60px rgba(255, 107, 0, 0.25);
+    }
+
+    .rh-logo-card img {
+      display: block;
+      height: 84px;
+      width: auto;
+      max-width: 100%;
+    }
+
+    .rh-hero-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 56px;
+      align-items: center;
+      margin-top: 60px;
+    }
+
+    .rh-icon-panel {
+      position: relative;
+      background: #FFFFFF;
+      border-radius: 28px;
+      padding: 14px;
+      width: 100%;
+      max-width: 380px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 80px rgba(255, 107, 0, 0.22), 0 0 0 1px rgba(255, 107, 0, 0.25);
+    }
+
+    .rh-icon-panel img {
+      width: 100%;
+      height: auto;
+      border-radius: 20px;
+      display: block;
+    }
+
+    .rh-steps {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 26px;
+    }
+
+    .rh-step-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      border-radius: 100px;
+      border: 1px solid rgba(255, 107, 0, 0.4);
+      background: rgba(255, 107, 0, 0.07);
+      color: var(--rh-orange-2);
+      font-family: var(--font-display);
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+    }
+
+    .rh-details h3 {
+      font-family: var(--font-display);
+      color: var(--text-primary);
+      font-size: clamp(1.8rem, 3.4vw, 2.6rem);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+    }
+
+    .rh-details h3 span {
+      color: var(--rh-orange);
+    }
+
+    .rh-details p.rh-lead {
+      font-size: 1.02rem;
+      margin-bottom: 28px;
+    }
+
+    .rh-features {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 34px;
+    }
+
+    .rh-feature {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: var(--radius-md);
-      padding: 24px;
-      width: 100%;
-      transition: border-color 0.3s;
+      padding: 18px;
+      transition: all 0.3s ease;
     }
 
-    .roadmap-step.active .roadmap-card {
-      border-color: rgba(168, 85, 247, 0.3);
+    .rh-feature:hover {
+      border-color: rgba(255, 107, 0, 0.5);
+      box-shadow: 0 0 30px rgba(255, 107, 0, 0.12);
+      transform: translateY(-3px);
     }
 
-    .roadmap-phase {
+    .rh-feature h4 {
+      color: var(--text-primary);
+      font-family: var(--font-display);
+      font-size: 0.98rem;
+      margin-bottom: 6px;
+    }
+
+    .rh-feature p {
+      font-size: 0.85rem;
+      line-height: 1.55;
+    }
+
+    .rh-ctas {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .btn-rihora {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 30px;
+      border-radius: var(--radius-sm);
+      background: linear-gradient(135deg, var(--rh-orange) 0%, #FF4D00 100%);
+      color: #FFFFFF;
+      font-weight: 600;
+      font-size: 0.98rem;
+      border: none;
+      box-shadow: 0 0 30px rgba(255, 107, 0, 0.35);
+      transition: all 0.3s ease;
+    }
+
+    .btn-rihora:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 45px rgba(255, 107, 0, 0.55);
+    }
+
+    .rh-url {
       font-family: var(--font-mono);
-      font-size: 0.65rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
+      font-size: 0.85rem;
+      color: var(--rh-orange-2);
+    }
+
+    .rh-how {
+      margin-top: 90px;
+    }
+
+    .rh-how-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .rh-how-card {
+      position: relative;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 32px 26px;
+      text-align: center;
+    }
+
+    .rh-how-num {
+      width: 46px;
+      height: 46px;
+      margin: 0 auto 18px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-weight: 700;
+      color: #fff;
+      background: linear-gradient(135deg, var(--rh-orange), #FF4D00);
+      box-shadow: 0 0 22px rgba(255, 107, 0, 0.4);
+    }
+
+    .rh-how-card h4 {
+      color: var(--text-primary);
+      font-family: var(--font-display);
+      font-size: 1.15rem;
       margin-bottom: 8px;
     }
 
-    .active .roadmap-phase {
-      color: #C084FC;
-    }
-
-    .next .roadmap-phase {
-      color: var(--accent-cyan);
-    }
-
-    .roadmap-card h4 {
-      font-family: var(--font-display);
-      font-size: 0.95rem;
-      font-weight: 700;
-      color: var(--text-primary);
-      margin-bottom: 12px;
-    }
-
-    .roadmap-card ul {
-      list-style: none;
-      font-size: 0.78rem;
-      color: var(--text-secondary);
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .roadmap-card ul li {
-      display: flex;
-      gap: 6px;
-      align-items: flex-start;
-    }
-
-    .roadmap-card ul li::before {
-      content: '→';
-      color: var(--accent-cyan);
-    }
-
-    /* Notify Block */
-    .om-closing {
-      margin-top: 80px;
-      background: linear-gradient(135deg, rgba(168, 85, 247, 0.05) 0%, rgba(0, 0, 0, 0.8) 100%);
-      border: 1px solid rgba(168, 85, 247, 0.15);
-      border-radius: var(--radius-lg);
-      padding: 60px;
+    .rh-closing {
+      margin-top: 90px;
       text-align: center;
-      position: relative;
-      overflow: hidden;
+      padding: 56px 28px;
+      border-radius: 24px;
+      border: 1px solid rgba(255, 107, 0, 0.3);
+      background: radial-gradient(ellipse at top, rgba(255, 107, 0, 0.12), rgba(17, 17, 17, 0.9) 70%);
     }
 
-    .om-closing-title {
+    .rh-closing h3 {
       font-family: var(--font-display);
-      font-size: clamp(1.8rem, 3.5vw, 2.5rem);
-      font-weight: 700;
       color: var(--text-primary);
+      font-size: clamp(1.6rem, 3vw, 2.3rem);
       margin-bottom: 12px;
     }
 
-    .om-closing-title span {
-      background: linear-gradient(135deg, #C084FC 0%, var(--accent-cyan) 100%);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
+    .rh-closing h3 span {
+      color: var(--rh-orange);
     }
 
-    .om-closing p {
-      font-size: 0.95rem;
-      color: var(--text-secondary);
-      margin-bottom: 30px;
+    .rh-closing p {
+      max-width: 560px;
+      margin: 0 auto 28px;
     }
 
-    .om-closing-input-wrap {
-      display: flex;
-      max-width: 480px;
-      margin: 0 auto;
-      gap: 10px;
+    .rh-closing .rh-ctas {
+      justify-content: center;
     }
 
-    .om-closing-input-wrap input {
-      flex-grow: 1;
-      background: rgba(0, 0, 0, 0.5);
-      border: 1px solid var(--border);
-      padding: 14px 20px;
-      border-radius: var(--radius-sm);
-      color: var(--text-primary);
-      font-family: var(--font-body);
-      font-size: 0.85rem;
-      outline: none;
-      transition: border-color 0.3s;
+    @media (max-width: 991px) {
+      .rh-hero-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .rh-icon-panel {
+        max-width: 420px;
+        margin: 0 auto;
+      }
+
+      .rh-how-grid {
+        grid-template-columns: 1fr;
+      }
     }
 
-    .om-closing-input-wrap input:focus {
-      border-color: #A855F7;
+    @media (max-width: 600px) {
+      .rh-features {
+        grid-template-columns: 1fr;
+      }
+
+      .rh-logo-card {
+        padding: 16px 22px;
+      }
+
+      .rh-logo-card img {
+        height: 56px;
+      }
+
+      .launch-strip a {
+        font-size: 0.78rem;
+        padding: 9px 16px;
+        text-align: left;
+      }
     }
 
     /* ── ABOUT & STATS SECTION ── */
@@ -1825,10 +1870,12 @@
       .founder-card {
         padding: 30px 24px;
       }
+
       .founder-content {
         grid-template-columns: 1fr;
         gap: 30px;
       }
+
       .mentors-grid {
         grid-template-columns: 1fr;
       }
@@ -2484,7 +2531,8 @@
     .tour-images-container {
       position: relative;
       width: 100%;
-      padding-top: 56.25%; /* 16:9 Aspect Ratio */
+      padding-top: 56.25%;
+      /* 16:9 Aspect Ratio */
       overflow: hidden;
       cursor: zoom-in;
     }
@@ -2498,8 +2546,8 @@
       object-fit: cover;
       opacity: 0;
       transform: scale(0.98);
-      transition: opacity 0.5s cubic-bezier(0.16, 1, 0.3, 1), 
-                  transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+      transition: opacity 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+        transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
       pointer-events: none;
       z-index: 1;
     }
@@ -2641,7 +2689,8 @@
       transform: scale(1.1);
     }
 
-    .lightbox-prev, .lightbox-next {
+    .lightbox-prev,
+    .lightbox-next {
       position: absolute;
       top: 50%;
       transform: translateY(-50%);
@@ -2659,14 +2708,20 @@
       opacity: 0.6;
     }
 
-    .lightbox-prev:hover, .lightbox-next:hover {
+    .lightbox-prev:hover,
+    .lightbox-next:hover {
       opacity: 1;
       background: rgba(255, 255, 255, 0.1);
       border-color: rgba(255, 255, 255, 0.2);
     }
 
-    .lightbox-prev { left: 40px; }
-    .lightbox-next { right: 40px; }
+    .lightbox-prev {
+      left: 40px;
+    }
+
+    .lightbox-next {
+      right: 40px;
+    }
 
     .lightbox-content {
       max-width: 85%;
@@ -2731,12 +2786,21 @@
     }
 
     @media (max-width: 768px) {
-      .lightbox-prev, .lightbox-next {
+
+      .lightbox-prev,
+      .lightbox-next {
         width: 44px;
         height: 44px;
       }
-      .lightbox-prev { left: 15px; }
-      .lightbox-next { right: 15px; }
+
+      .lightbox-prev {
+        left: 15px;
+      }
+
+      .lightbox-next {
+        right: 15px;
+      }
+
       .tour-info-card {
         padding: 20px 24px;
       }
@@ -2755,7 +2819,9 @@
 
   <!-- Custom trailing cursor follower -->
   <div id="custom-cursor" style="left: 643px; top: 25px;"></div>
-  <div id="custom-cursor-follower" style="left: 643px; top: 25px; transform: translate(-50%, -50%) scale(1); border-color: rgba(0, 217, 255, 0.25); background-color: transparent;"></div>
+  <div id="custom-cursor-follower"
+    style="left: 643px; top: 25px; transform: translate(-50%, -50%) scale(1); border-color: rgba(0, 217, 255, 0.25); background-color: transparent;">
+  </div>
 
   <!-- Floating Navigation Bar -->
   <nav id="nav" class="">
@@ -2770,7 +2836,7 @@
       <li><a href="#workspace-tour">Tour</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#team">Team</a></li>
-      <li><a href="#ovi-memory">Ovi Memory</a></li>
+      <li><a href="#rihora">Rihora<span class="nav-new-tag">NEW</span></a></li>
       <li><a href="docs.html">Docs</a></li>
       <li><a href="services.html">Services</a></li>
       <li><a href="#download">Download</a></li>
@@ -2798,7 +2864,8 @@
           <div class="hero-system-status">SYSTEM BOOT · KETRON_LABS v2.0 · INDIA</div>
           <h1 class="hero-title">
             <span id="hero-static">Tools built for </span><br>
-            <span class="gword" id="hero-typed">Developers.</span><span class="type-cursor" style="animation: auto ease 0s 1 normal none running none; opacity: 0.4;">|</span>
+            <span class="gword" id="hero-typed">Developers.</span><span class="type-cursor"
+              style="animation: auto ease 0s 1 normal none running none; opacity: 0.4;">|</span>
           </h1>
           <p class="hero-subtitle">We build lightweight, highly-optimized agentic developer tools and privacy-centric
             software
@@ -2807,7 +2874,8 @@
             <a href="#products" class="btn btn-primary btn-magnetic">
               Explore Products
               <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M2.5 6H9.5M9.5 6L6 2.5M9.5 6L6 9.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                <path d="M2.5 6H9.5M9.5 6L6 2.5M9.5 6L6 9.5" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round"></path>
               </svg>
             </a>
             <a href="#download" class="btn btn-secondary">↓ Download Free</a>
@@ -2815,14 +2883,35 @@
         </div>
 
         <div class="hero-right-wrap rv delay-2 vis">
-          <div class="hero-showcase-wrapper" id="hero-showcase" style="transform: translateY(0px) rotateX(1deg) rotateY(1deg);">
+          <div class="hero-showcase-wrapper" id="hero-showcase"
+            style="transform: translateY(0px) rotateX(1deg) rotateY(1deg);">
             <div class="mockup-header">
               <span class="mockup-dot red"></span>
               <span class="mockup-dot yellow"></span>
               <span class="mockup-dot green"></span>
               <span class="mockup-title">ketron_labs.py</span>
             </div>
-            <div class="mockup-body" id="hero-mockup-code"><div style="opacity: 1; transform: translateY(0px); transition: 0.4s;"><span class="comment"># Activate autonomous coding...</span></div><div style="opacity: 1; transform: translateY(0px); transition: 0.4s;"><span class="kw">import</span> <span class="var">ketron</span></div><div style="opacity: 1; transform: translateY(0px); transition: 0.4s;"><span class="var">pilot</span> = <span class="var">ketron</span>.<span class="fn">Pilot</span>()</div><div style="opacity: 1; transform: translateY(0px); transition: 0.4s;"><span class="var">pilot</span>.<span class="fn">set_goal</span>(<span class="str">"build and test local api"</span>)</div><div style="opacity: 1; transform: translateY(0px); transition: 0.4s;"><span class="comment"># Agent: Scanning codebase... Done.</span></div><div style="opacity: 1; transform: translateY(0px); transition: 0.4s;"><span class="comment"># Agent: Writing endpoints in app.py... Done.</span></div><div style="opacity: 1; transform: translateY(0px); transition: 0.4s;"><span class="comment"># Agent: Running compiler &amp; tests... All OK.</span></div><div style="opacity: 1; transform: translateY(0px); transition: 0.4s;"><span class="var">pilot</span>.<span class="fn">deploy</span>()</div></div>
+            <div class="mockup-body" id="hero-mockup-code">
+              <div style="opacity: 1; transform: translateY(0px); transition: 0.4s;"><span class="comment"># Activate
+                  autonomous coding...</span></div>
+              <div style="opacity: 1; transform: translateY(0px); transition: 0.4s;"><span class="kw">import</span>
+                <span class="var">ketron</span>
+              </div>
+              <div style="opacity: 1; transform: translateY(0px); transition: 0.4s;"><span class="var">pilot</span> =
+                <span class="var">ketron</span>.<span class="fn">Pilot</span>()
+              </div>
+              <div style="opacity: 1; transform: translateY(0px); transition: 0.4s;"><span
+                  class="var">pilot</span>.<span class="fn">set_goal</span>(<span class="str">"build and test local
+                  api"</span>)</div>
+              <div style="opacity: 1; transform: translateY(0px); transition: 0.4s;"><span class="comment"># Agent:
+                  Scanning codebase... Done.</span></div>
+              <div style="opacity: 1; transform: translateY(0px); transition: 0.4s;"><span class="comment"># Agent:
+                  Writing endpoints in app.py... Done.</span></div>
+              <div style="opacity: 1; transform: translateY(0px); transition: 0.4s;"><span class="comment"># Agent:
+                  Running compiler &amp; tests... All OK.</span></div>
+              <div style="opacity: 1; transform: translateY(0px); transition: 0.4s;"><span
+                  class="var">pilot</span>.<span class="fn">deploy</span>()</div>
+            </div>
           </div>
         </div>
       </div>
@@ -2834,6 +2923,15 @@
     </div>
   </section>
 
+  <!-- Rihora Launch Strip -->
+  <div class="launch-strip rv">
+    <a href="#rihora">
+      <span class="rh-live-dot"></span>
+      <span><strong>New launch:</strong> Rihora, a smart QR-based dining system for restaurants, is now live.</span>
+      <span style="color: var(--rh-orange-2);">Explore →</span>
+    </a>
+  </div>
+
   <div class="divider"></div>
 
   <!-- Products Section -->
@@ -2842,7 +2940,8 @@
       <div style="text-align: center; margin-bottom: 80px;">
         <div class="section-label rv vis" style="justify-content: center;">Our Products</div>
         <h2 class="section-title rv delay-1 vis">Build fast. <span>Browse private.</span></h2>
-        <p class="section-desc rv delay-2 vis" style="margin: 0 auto;">Two premium applications engineered from scratch to
+        <p class="section-desc rv delay-2 vis" style="margin: 0 auto;">Two premium applications engineered from scratch
+          to
           bridge the gap between development and surfing.</p>
       </div>
 
@@ -2863,13 +2962,33 @@
                   <div class="workspace-tab">index.html</div>
                   <div class="workspace-tab">styles.css</div>
                 </div>
-                <div class="workspace-code" id="visual-editor-code"><div style="opacity: 0; transform: translateY(4px); transition: all 0.3s; transition-delay: 0ms;" class="code-line vis"><span class="comment"># Goal: Create filter function</span></div><div style="opacity: 0; transform: translateY(4px); transition: all 0.3s; transition-delay: 150ms;" class="code-line vis"><span class="kw">def</span> <span class="fn">quicksort</span>(arr):</div><div style="opacity: 0; transform: translateY(4px); transition: all 0.3s; transition-delay: 300ms;" class="code-line vis">    <span class="kw">if</span> len(arr) &lt;= <span class="var">1</span>: <span class="kw">return</span> arr</div><div style="opacity: 0; transform: translateY(4px); transition: all 0.3s; transition-delay: 450ms;" class="code-line vis">    pivot = arr[len(arr) // <span class="var">2</span>]</div><div style="opacity: 0; transform: translateY(4px); transition: all 0.3s; transition-delay: 600ms;" class="code-line vis">    <span class="comment"># [Agent] running compiler &amp; tests...</span></div><div style="opacity: 0; transform: translateY(4px); transition: all 0.3s; transition-delay: 750ms;" class="code-line vis">    <span class="comment"># Status: All 12 test assertions PASSED.</span></div><div style="opacity: 0; transform: translateY(4px); transition: all 0.3s; transition-delay: 900ms;" class="code-line vis">    <span class="kw">return</span> quicksort([x <span class="kw">for</span> x <span class="kw">in</span> arr])</div></div>
+                <div class="workspace-code" id="visual-editor-code">
+                  <div style="opacity: 0; transform: translateY(4px); transition: all 0.3s; transition-delay: 0ms;"
+                    class="code-line vis"><span class="comment"># Goal: Create filter function</span></div>
+                  <div style="opacity: 0; transform: translateY(4px); transition: all 0.3s; transition-delay: 150ms;"
+                    class="code-line vis"><span class="kw">def</span> <span class="fn">quicksort</span>(arr):</div>
+                  <div style="opacity: 0; transform: translateY(4px); transition: all 0.3s; transition-delay: 300ms;"
+                    class="code-line vis"> <span class="kw">if</span> len(arr) &lt;= <span class="var">1</span>: <span
+                      class="kw">return</span> arr</div>
+                  <div style="opacity: 0; transform: translateY(4px); transition: all 0.3s; transition-delay: 450ms;"
+                    class="code-line vis"> pivot = arr[len(arr) // <span class="var">2</span>]</div>
+                  <div style="opacity: 0; transform: translateY(4px); transition: all 0.3s; transition-delay: 600ms;"
+                    class="code-line vis"> <span class="comment"># [Agent] running compiler &amp; tests...</span></div>
+                  <div style="opacity: 0; transform: translateY(4px); transition: all 0.3s; transition-delay: 750ms;"
+                    class="code-line vis"> <span class="comment"># Status: All 12 test assertions PASSED.</span></div>
+                  <div style="opacity: 0; transform: translateY(4px); transition: all 0.3s; transition-delay: 900ms;"
+                    class="code-line vis"> <span class="kw">return</span> quicksort([x <span class="kw">for</span> x
+                    <span class="kw">in</span> arr])
+                  </div>
+                </div>
               </div>
 
               <!-- Pilot Mode status simulator -->
               <div class="collab-overlay">
-                <div class="collab-header" style="color: var(--accent-cyan); text-shadow: 0 0 8px rgba(0, 217, 255, 0.4);">
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="animation: pulseCyan 1.5s infinite alternate;">
+                <div class="collab-header"
+                  style="color: var(--accent-cyan); text-shadow: 0 0 8px rgba(0, 217, 255, 0.4);">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    style="animation: pulseCyan 1.5s infinite alternate;">
                     <circle cx="12" cy="12" r="9"></circle>
                     <circle cx="12" cy="12" r="3"></circle>
                     <line x1="12" y1="1" x2="12" y2="23"></line>
@@ -2877,16 +2996,20 @@
                   </svg>
                   PILOT ACTIVE
                 </div>
-                <div class="collab-user" style="margin-bottom: 6px; font-family: var(--font-mono); font-size: 0.7rem; color: #10B981;">
+                <div class="collab-user"
+                  style="margin-bottom: 6px; font-family: var(--font-mono); font-size: 0.7rem; color: #10B981;">
                   <span class="user-avatar-dot" style="background:#10B981; box-shadow: 0 0 6px #10B981;"></span>
                   <span>✓ Write main.py</span>
                 </div>
-                <div class="collab-user" style="margin-bottom: 6px; font-family: var(--font-mono); font-size: 0.7rem; color: #10B981;">
+                <div class="collab-user"
+                  style="margin-bottom: 6px; font-family: var(--font-mono); font-size: 0.7rem; color: #10B981;">
                   <span class="user-avatar-dot" style="background:#10B981; box-shadow: 0 0 6px #10B981;"></span>
                   <span>✓ Compile code</span>
                 </div>
-                <div class="collab-user" style="font-family: var(--font-mono); font-size: 0.7rem; color: var(--accent-cyan);">
-                  <span class="user-avatar-dot" style="background:var(--accent-cyan); box-shadow: 0 0 8px var(--accent-cyan); animation: pulseCyan 1s infinite alternate;"></span>
+                <div class="collab-user"
+                  style="font-family: var(--font-mono); font-size: 0.7rem; color: var(--accent-cyan);">
+                  <span class="user-avatar-dot"
+                    style="background:var(--accent-cyan); box-shadow: 0 0 8px var(--accent-cyan); animation: pulseCyan 1s infinite alternate;"></span>
                   <span>⚡ Testing local suite...</span>
                 </div>
               </div>
@@ -2897,7 +3020,10 @@
         <div class="product-details rv delay-1 vis">
           <div class="section-label">Lightweight Code Editor with Agentic AI</div>
           <h3 class="section-title">Ketron Code Editor</h3>
-          <p class="section-desc">KC Editor is a lightweight Agentic IDE featuring local Pilot Mode for autonomous coding and Ovius Pulse — an integrated visual website builder. Powered by the <strong style="color:var(--accent-cyan)">Gemini API</strong>, it lets you edit code textually and visually with bidirectional real-time synchronization. Runs smoothly even on 4 GB RAM systems.</p>
+          <p class="section-desc">KC Editor is a lightweight Agentic IDE featuring local Pilot Mode for autonomous
+            coding and Ovius Pulse — an integrated visual website builder. Powered by the <strong
+              style="color:var(--accent-cyan)">Gemini API</strong>, it lets you edit code textually and visually with
+            bidirectional real-time synchronization. Runs smoothly even on 4 GB RAM systems.</p>
 
           <div class="feature-list">
             <div class="feature-item">
@@ -2952,7 +3078,8 @@
               </div>
               <div class="feature-text">
                 <h4>Ovius Pulse Visual Builder</h4>
-                <p>Build HTML pages visually with real-time bidirectional sync. Drag, edit, and layout elements on canvas while KC Editor automatically updates the code under the hood (and vice versa).</p>
+                <p>Build HTML pages visually with real-time bidirectional sync. Drag, edit, and layout elements on
+                  canvas while KC Editor automatically updates the code under the hood (and vice versa).</p>
               </div>
             </div>
           </div>
@@ -2994,21 +3121,26 @@
 
         <!-- Phase 1 -->
         <div class="premium-card rv delay-1">
-          <div class="card-content-wrap" style="padding: 32px; min-height: 310px; display: flex; flex-direction: column;">
-            <div style="width: 46px; height: 46px; border-radius: 10px; background: rgba(59,130,246,0.08); border: 1px solid rgba(59,130,246,0.2); display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+          <div class="card-content-wrap"
+            style="padding: 32px; min-height: 310px; display: flex; flex-direction: column;">
+            <div
+              style="width: 46px; height: 46px; border-radius: 10px; background: rgba(59,130,246,0.08); border: 1px solid rgba(59,130,246,0.2); display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent-blue)" stroke-width="2">
                 <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
                 <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path>
               </svg>
             </div>
-            <div style="font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--accent-blue); margin-bottom: 8px;">
+            <div
+              style="font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--accent-blue); margin-bottom: 8px;">
               Phase 01 — Write &amp; Edit</div>
-            <h4 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--text-primary); margin-bottom: 12px;">
+            <h4
+              style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--text-primary); margin-bottom: 12px;">
               Understands Your Codebase</h4>
             <p style="font-size: 0.83rem; line-height: 1.7; color: var(--text-secondary); flex-grow: 1;">Tell Pilot your
               goal in plain English. It reads your project files, understands the module graph, and writes precise
               multi-file changes — never hallucinating unknown APIs or packages.</p>
-            <div style="margin-top: 20px; background: #020202; border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 14px; font-family: var(--font-mono); font-size: 0.7rem; line-height: 1.9;">
+            <div
+              style="margin-top: 20px; background: #020202; border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 14px; font-family: var(--font-mono); font-size: 0.7rem; line-height: 1.9;">
               <span style="color:#6B7280;"># Goal set:</span><br>
               <span style="color:#F472B6;">"Add a REST endpoint for user login"</span><br>
               <span style="color:#6B7280;"># Writing: auth.py, routes.py updated...</span>
@@ -3018,8 +3150,10 @@
 
         <!-- Phase 2 -->
         <div class="premium-card rv delay-2">
-          <div class="card-content-wrap" style="padding: 32px; min-height: 310px; display: flex; flex-direction: column;">
-            <div style="width: 46px; height: 46px; border-radius: 10px; background: rgba(0,217,255,0.08); border: 1px solid rgba(0,217,255,0.2); display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+          <div class="card-content-wrap"
+            style="padding: 32px; min-height: 310px; display: flex; flex-direction: column;">
+            <div
+              style="width: 46px; height: 46px; border-radius: 10px; background: rgba(0,217,255,0.08); border: 1px solid rgba(0,217,255,0.2); display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent-cyan)" stroke-width="2">
                 <circle cx="11" cy="11" r="8"></circle>
                 <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
@@ -3027,14 +3161,17 @@
                 <line x1="8" y1="11" x2="14" y2="11"></line>
               </svg>
             </div>
-            <div style="font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--accent-cyan); margin-bottom: 8px;">
+            <div
+              style="font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--accent-cyan); margin-bottom: 8px;">
               Phase 02 — Analyze &amp; Plan</div>
-            <h4 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--text-primary); margin-bottom: 12px;">
+            <h4
+              style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--text-primary); margin-bottom: 12px;">
               Maps Your Entire Project</h4>
             <p style="font-size: 0.83rem; line-height: 1.7; color: var(--text-secondary); flex-grow: 1;">Before writing
               a single line, Pilot reads every relevant file in your workspace, maps module dependencies, and builds a
               step-by-step implementation plan — so changes are always coherent and complete.</p>
-            <div style="margin-top: 20px; background: #020202; border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 14px; font-family: var(--font-mono); font-size: 0.7rem; line-height: 1.9;">
+            <div
+              style="margin-top: 20px; background: #020202; border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 14px; font-family: var(--font-mono); font-size: 0.7rem; line-height: 1.9;">
               <span style="color:#6B7280;"># Reading: main.py, models.py, utils.py</span><br>
               <span style="color:#60A5FA;">[Plan] Step 1 → create auth.py</span><br>
               <span style="color:#60A5FA;">[Plan] Step 2 → patch routes.py:L48</span>
@@ -3044,21 +3181,26 @@
 
         <!-- Phase 3 -->
         <div class="premium-card rv delay-3">
-          <div class="card-content-wrap" style="padding: 32px; min-height: 310px; display: flex; flex-direction: column;">
-            <div style="width: 46px; height: 46px; border-radius: 10px; background: rgba(59,130,246,0.08); border: 1px solid rgba(59,130,246,0.2); display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+          <div class="card-content-wrap"
+            style="padding: 32px; min-height: 310px; display: flex; flex-direction: column;">
+            <div
+              style="width: 46px; height: 46px; border-radius: 10px; background: rgba(59,130,246,0.08); border: 1px solid rgba(59,130,246,0.2); display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent-blue)" stroke-width="2">
                 <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
                 <polyline points="22 4 12 14.01 9 11.01"></polyline>
               </svg>
             </div>
-            <div style="font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--accent-blue); margin-bottom: 8px;">
+            <div
+              style="font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--accent-blue); margin-bottom: 8px;">
               Phase 03 — Test &amp; Self-Debug</div>
-            <h4 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--text-primary); margin-bottom: 12px;">
+            <h4
+              style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--text-primary); margin-bottom: 12px;">
               Fixes Its Own Mistakes</h4>
             <p style="font-size: 0.83rem; line-height: 1.7; color: var(--text-secondary); flex-grow: 1;">If tests fail
               or exceptions are thrown, Pilot reads the full traceback, pinpoints the root cause, and surgically patches
               the code — looping autonomously until every assertion passes.</p>
-            <div style="margin-top: 20px; background: #020202; border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 14px; font-family: var(--font-mono); font-size: 0.7rem; line-height: 1.9;">
+            <div
+              style="margin-top: 20px; background: #020202; border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 14px; font-family: var(--font-mono); font-size: 0.7rem; line-height: 1.9;">
               <span style="color:#EF4444;">✗ AssertionError at test_auth.py:38</span><br>
               <span style="color:#6B7280;"># Tracing bug. Applying fix...</span><br>
               <span style="color:#34D399;">✓ All 22 assertions passed.</span>
@@ -3070,21 +3212,27 @@
 
       <!-- Live Terminal Simulation -->
       <div class="rv" style="margin-top: 60px;">
-        <div style="background: #010101; border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; box-shadow: 0 30px 60px rgba(0,0,0,0.8), 0 0 40px rgba(59,130,246,0.06);">
+        <div
+          style="background: #010101; border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; box-shadow: 0 30px 60px rgba(0,0,0,0.8), 0 0 40px rgba(59,130,246,0.06);">
           <!-- Terminal Topbar -->
-          <div style="background: #060606; padding: 12px 20px; display: flex; align-items: center; gap: 8px; border-bottom: 1px solid var(--border);">
+          <div
+            style="background: #060606; padding: 12px 20px; display: flex; align-items: center; gap: 8px; border-bottom: 1px solid var(--border);">
             <span class="mockup-dot red"></span>
             <span class="mockup-dot yellow"></span>
             <span class="mockup-dot green"></span>
-            <span style="font-family: var(--font-mono); font-size: 0.7rem; color: var(--text-secondary); margin-left: 10px;">ketron_pilot
+            <span
+              style="font-family: var(--font-mono); font-size: 0.7rem; color: var(--text-secondary); margin-left: 10px;">ketron_pilot
               — zsh — 96x28</span>
-            <div style="margin-left: auto; display: flex; align-items: center; gap: 6px; font-family: var(--font-mono); font-size: 0.6rem; color: var(--accent-cyan); background: rgba(0,217,255,0.06); padding: 3px 10px; border-radius: 100px; border: 1px solid rgba(0,217,255,0.15);">
-              <span style="width: 5px; height: 5px; border-radius: 50%; background: #10B981; box-shadow: 0 0 5px #10B981; display: inline-block; animation: pulseGreen 2s ease-in-out infinite;"></span>
+            <div
+              style="margin-left: auto; display: flex; align-items: center; gap: 6px; font-family: var(--font-mono); font-size: 0.6rem; color: var(--accent-cyan); background: rgba(0,217,255,0.06); padding: 3px 10px; border-radius: 100px; border: 1px solid rgba(0,217,255,0.15);">
+              <span
+                style="width: 5px; height: 5px; border-radius: 50%; background: #10B981; box-shadow: 0 0 5px #10B981; display: inline-block; animation: pulseGreen 2s ease-in-out infinite;"></span>
               PILOT ACTIVE
             </div>
           </div>
           <!-- Terminal Body -->
-          <div id="pilot-terminal" style="padding: 24px 28px; font-family: var(--font-mono); font-size: 0.79rem; line-height: 2.1; height: 450px; overflow-y: auto; color: #D8DEE9;">
+          <div id="pilot-terminal"
+            style="padding: 24px 28px; font-family: var(--font-mono); font-size: 0.79rem; line-height: 2.1; height: 450px; overflow-y: auto; color: #D8DEE9;">
           </div>
         </div>
       </div>
@@ -3092,49 +3240,65 @@
       <!-- Stats Row -->
       <div class="rv pilot-stats-grid">
         <div style="background: var(--bg-secondary); padding: 28px; text-align: center;">
-          <div style="font-family: var(--font-display); font-size: 2rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 4px;">
+          <div
+            style="font-family: var(--font-display); font-size: 2rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 4px;">
             Gemini</div>
-          <div style="font-family: var(--font-mono); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-secondary);">
+          <div
+            style="font-family: var(--font-mono); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-secondary);">
             API Powered</div>
         </div>
         <div style="background: var(--bg-secondary); padding: 28px; text-align: center;">
-          <div style="font-family: var(--font-display); font-size: 2rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 4px;">
+          <div
+            style="font-family: var(--font-display); font-size: 2rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 4px;">
             3-Phase</div>
-          <div style="font-family: var(--font-mono); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-secondary);">
+          <div
+            style="font-family: var(--font-mono); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-secondary);">
             Agentic Loop</div>
         </div>
         <div style="background: var(--bg-secondary); padding: 28px; text-align: center;">
-          <div style="font-family: var(--font-display); font-size: 2rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 4px;">
+          <div
+            style="font-family: var(--font-display); font-size: 2rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 4px;">
             Multi</div>
-          <div style="font-family: var(--font-mono); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-secondary);">
+          <div
+            style="font-family: var(--font-mono); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-secondary);">
             File Editing</div>
         </div>
         <div style="background: var(--bg-secondary); padding: 28px; text-align: center;">
-          <div style="font-family: var(--font-display); font-size: 2rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 4px;">
+          <div
+            style="font-family: var(--font-display); font-size: 2rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 4px;">
             Auto</div>
-          <div style="font-family: var(--font-mono); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-secondary);">
+          <div
+            style="font-family: var(--font-mono); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-secondary);">
             Self-Debugger</div>
         </div>
       </div>
 
       <!-- Closing CTA -->
-      <div class="rv" style="margin-top: 70px; background: linear-gradient(135deg, rgba(59,130,246,0.06) 0%, rgba(0,217,255,0.03) 100%); border: 1px solid rgba(59,130,246,0.2); border-radius: var(--radius-lg); padding: 60px; text-align: center; position: relative; overflow: hidden;">
-        <div style="position: absolute; top: -80px; right: -80px; width: 260px; height: 260px; border-radius: 50%; background: radial-gradient(circle, rgba(0,217,255,0.07) 0%, transparent 70%); pointer-events: none;">
+      <div class="rv"
+        style="margin-top: 70px; background: linear-gradient(135deg, rgba(59,130,246,0.06) 0%, rgba(0,217,255,0.03) 100%); border: 1px solid rgba(59,130,246,0.2); border-radius: var(--radius-lg); padding: 60px; text-align: center; position: relative; overflow: hidden;">
+        <div
+          style="position: absolute; top: -80px; right: -80px; width: 260px; height: 260px; border-radius: 50%; background: radial-gradient(circle, rgba(0,217,255,0.07) 0%, transparent 70%); pointer-events: none;">
         </div>
-        <div style="position: absolute; bottom: -60px; left: -60px; width: 200px; height: 200px; border-radius: 50%; background: radial-gradient(circle, rgba(59,130,246,0.07) 0%, transparent 70%); pointer-events: none;">
+        <div
+          style="position: absolute; bottom: -60px; left: -60px; width: 200px; height: 200px; border-radius: 50%; background: radial-gradient(circle, rgba(59,130,246,0.07) 0%, transparent 70%); pointer-events: none;">
         </div>
-        <div style="font-family: var(--font-mono); font-size: 0.65rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--accent-cyan); margin-bottom: 14px;">
+        <div
+          style="font-family: var(--font-mono); font-size: 0.65rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--accent-cyan); margin-bottom: 14px;">
           Now Available in KC Editor v1.0</div>
-        <h3 style="font-family: var(--font-display); font-size: clamp(1.8rem, 3.5vw, 2.5rem); font-weight: 700; color: var(--text-primary); margin-bottom: 14px; line-height: 1.2;">
-          Ready to let your editor <span style="color: transparent; background: linear-gradient(135deg, var(--accent-blue), var(--accent-cyan)); -webkit-background-clip: text; background-clip: text;">code
+        <h3
+          style="font-family: var(--font-display); font-size: clamp(1.8rem, 3.5vw, 2.5rem); font-weight: 700; color: var(--text-primary); margin-bottom: 14px; line-height: 1.2;">
+          Ready to let your editor <span
+            style="color: transparent; background: linear-gradient(135deg, var(--accent-blue), var(--accent-cyan)); -webkit-background-clip: text; background-clip: text;">code
             for you?</span></h3>
-        <p style="font-size: 0.95rem; color: var(--text-secondary); max-width: 520px; margin: 0 auto 32px; line-height: 1.7;">
+        <p
+          style="font-size: 0.95rem; color: var(--text-secondary); max-width: 520px; margin: 0 auto 32px; line-height: 1.7;">
           Ketron Code Editor is free and engineered to run on any machine. Add your Gemini API key, enable Pilot Mode,
           and build faster than ever before.</p>
         <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
           <a href="#download" class="btn btn-primary btn-magnetic">Download KC Editor Free
             <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
-              <path d="M2.5 6H9.5M9.5 6L6 2.5M9.5 6L6 9.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M2.5 6H9.5M9.5 6L6 2.5M9.5 6L6 9.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round"></path>
             </svg>
           </a>
           <a href="#products" class="btn btn-secondary">View All Features</a>
@@ -3158,7 +3322,9 @@
           Visual Interface
         </div>
         <h2 class="section-title rv delay-1">Explore the <span>KC Workspace</span></h2>
-        <p class="section-desc rv delay-2" style="margin: 0 auto; max-width: 680px;">Take a detailed tour through the onboarding wizard, project management startup board, visual page builders, and autonomous code execution environments of Ketron Code Editor.</p>
+        <p class="section-desc rv delay-2" style="margin: 0 auto; max-width: 680px;">Take a detailed tour through the
+          onboarding wizard, project management startup board, visual page builders, and autonomous code execution
+          environments of Ketron Code Editor.</p>
       </div>
 
       <div class="tour-layout rv">
@@ -3229,7 +3395,7 @@
                 <span id="tour-status-text">STEP 1/7</span>
               </div>
             </div>
-            
+
             <div class="tour-view-wrapper">
               <div class="tour-images-container" id="tour-images-container">
                 <!-- All images preloaded for instant transitions -->
@@ -3240,7 +3406,7 @@
                 <img src="oviuspulse.png" class="tour-img" alt="Ovius Pulse Visual Builder" data-index="4">
                 <img src="editorcode.png" class="tour-img" alt="Workspace Canvas Code Editor" data-index="5">
                 <img src="pilotmode.png" class="tour-img" alt="Pilot Mode Terminal" data-index="6">
-                
+
                 <!-- Zoom Expand Overlay Button -->
                 <button class="tour-zoom-btn" id="tour-zoom-btn" aria-label="Expand Screenshot">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
@@ -3263,7 +3429,8 @@
                 <span class="tour-tag">Local-First</span>
               </div>
               <h3 class="tour-info-title" id="tour-info-title">Welcome Onboarding Wizard</h3>
-              <p class="tour-info-desc" id="tour-info-desc">A clean, modern onboarding flow that welcomes you to the local-first coding workspace. Zero accounts or logins required to get started.</p>
+              <p class="tour-info-desc" id="tour-info-desc">A clean, modern onboarding flow that welcomes you to the
+                local-first coding workspace. Zero accounts or logins required to get started.</p>
             </div>
           </div>
         </div>
@@ -3321,7 +3488,8 @@
               </div>
               <div class="feature-text">
                 <h4>Ovius Search Engine</h4>
-                <p>Native integration with Ovius Search compiles knowledge boards, blocks tracking variables, and delivers privacy-first developer search results.</p>
+                <p>Native integration with Ovius Search compiles knowledge boards, blocks tracking variables, and
+                  delivers privacy-first developer search results.</p>
               </div>
             </div>
           </div>
@@ -3450,7 +3618,8 @@
           <div class="founder-content">
             <div class="founder-left">
               <div class="founder-avatar-wrap">
-                <img src="me.png" alt="Rithish S" onerror="this.outerHTML='&lt;div class=&quot;founder-avatar-ph&quot;&gt;👤&lt;/div&gt;'">
+                <img src="me.png" alt="Rithish S"
+                  onerror="this.outerHTML='&lt;div class=&quot;founder-avatar-ph&quot;&gt;👤&lt;/div&gt;'">
               </div>
               <div class="founder-name-wrap">
                 <span class="founder-badge">Founder &amp; Lead Architect</span>
@@ -3458,14 +3627,22 @@
                 <div class="founder-meta">15-Year-Old Developer &amp; Tech Pioneer · India</div>
               </div>
             </div>
-            
+
             <div class="founder-right">
-              <p class="founder-bio">Rithish S is a visionary 15-year-old software developer and lead architect from India, committed to democratizing coding workflows. Driven by a deep passion for system design, he engineered both the Ketron Code Editor and Ovius Browser from scratch with a local-first philosophy. By optimizing these tools to run efficiently on standard consumer hardware, Rithish aims to eliminate technical barriers, making high-performance agentic coding accessible to creators worldwide.</p>
+              <p class="founder-bio">Rithish S is a visionary 15-year-old software developer and lead architect from
+                India, committed to democratizing coding workflows. Driven by a deep passion for system design, he
+                engineered both the Ketron Code Editor and Ovius Browser from scratch with a local-first philosophy. By
+                optimizing these tools to run efficiently on standard consumer hardware, Rithish aims to eliminate
+                technical barriers, making high-performance agentic coding accessible to creators worldwide.</p>
               <div class="founder-quote">
-                <svg class="quote-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent-cyan)" stroke-width="2.5">
-                  <path d="M3 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2H4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2h2c0 2.5-1 4-3 5.5v1.5zM14 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2h-4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2h2c0 2.5-1 4-3 5.5v1.5z"></path>
+                <svg class="quote-icon" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                  stroke="var(--accent-cyan)" stroke-width="2.5">
+                  <path
+                    d="M3 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2H4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2h2c0 2.5-1 4-3 5.5v1.5zM14 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2h-4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2h2c0 2.5-1 4-3 5.5v1.5z">
+                  </path>
                 </svg>
-                <span>"Our mission is to eliminate artificial barriers and hardware limitations in software development, enabling developers to turn their logic into reality without friction."</span>
+                <span>"Our mission is to eliminate artificial barriers and hardware limitations in software development,
+                  enabling developers to turn their logic into reality without friction."</span>
               </div>
             </div>
           </div>
@@ -3474,14 +3651,16 @@
 
       <!-- Advisory & Mentors -->
       <div style="text-align: center; margin-top: 60px; margin-bottom: 30px;">
-        <div class="section-label rv" style="justify-content: center; font-size: 0.68rem; opacity: 0.85;">Advisory &amp; Mentorship</div>
+        <div class="section-label rv" style="justify-content: center; font-size: 0.68rem; opacity: 0.85;">Advisory &amp;
+          Mentorship</div>
       </div>
 
       <div class="mentors-grid">
         <!-- Dr. Jagadish Kumar -->
         <div class="team-card rv delay-1">
           <div class="team-avatar-wrap">
-            <img src="Dr.jagathish.png" alt="Dr. Jagadish Kumar" onerror="this.outerHTML='&lt;div class=&quot;team-avatar-ph&quot;&gt;🎓&lt;/div&gt;'">
+            <img src="Dr.jagathish.png" alt="Dr. Jagadish Kumar"
+              onerror="this.outerHTML='&lt;div class=&quot;team-avatar-ph&quot;&gt;🎓&lt;/div&gt;'">
           </div>
           <h3 class="team-name">Dr. Jagadish Kumar</h3>
           <div class="team-role">Coding Mentor &amp; Assistant Professor</div>
@@ -3494,7 +3673,8 @@
         <!-- Dr. Theodore Immanuel -->
         <div class="team-card rv delay-2">
           <div class="team-avatar-wrap">
-            <img src="Dr.Theo.png" alt="Dr. Theodore Immanuel" onerror="this.outerHTML='&lt;div class=&quot;team-avatar-ph&quot;&gt;🏫&lt;/div&gt;'">
+            <img src="Dr.Theo.png" alt="Dr. Theodore Immanuel"
+              onerror="this.outerHTML='&lt;div class=&quot;team-avatar-ph&quot;&gt;🏫&lt;/div&gt;'">
           </div>
           <h3 class="team-name">Dr. Theodore Immanuel</h3>
           <div class="team-role">CEO &amp; Educational Visionary</div>
@@ -3508,151 +3688,97 @@
 
   <div class="divider"></div>
 
-  <!-- Ovi Memory (Coming Soon) -->
-  <section id="ovi-memory" class="ovi-memory-section">
+  <!-- Rihora (Now Live) -->
+  <section id="rihora" class="rihora-section">
     <div class="container">
-      <div style="text-align: center; margin-bottom: 60px;">
-        <div style="display: block; margin-bottom: 28px;">
-          <div class="coming-soon-badge rv" style="margin: 0 auto;">
-            <span class="user-avatar-dot" style="background:#A855F7; box-shadow:0 0 8px #A855F7;"></span>
-            COMING SOON
+      <div style="text-align: center;">
+        <div class="rh-badge rv">
+          <span class="rh-live-dot"></span>
+          NOW LIVE · LAUNCHED 19 DEC 2026
+        </div>
+        <div class="rv delay-1">
+          <div class="rh-logo-card">
+            <img src="rihora-logo.png" alt="Rihora — Scan, Order, Enjoy">
           </div>
         </div>
-        <div class="rv delay-2" style="display: inline-flex; align-items: center; justify-content: center; gap: 24px; margin-bottom: 24px; vertical-align: middle; width: 100%;">
-          <img src="ovmemlogo.png" alt="Ovi Memory" class="om-logo" style="margin: 0; height: 96px; filter: drop-shadow(0 0 30px rgba(168, 85, 247, 0.45));" onerror="this.style.display='none'">
-          <h2 class="section-title" style="margin: 0; padding: 0; line-height: 1; font-size: clamp(2.5rem, 5.5vw, 4.4rem); font-weight: 800; letter-spacing: -0.03em; background: linear-gradient(135deg, #FFFFFF 40%, #C084FC 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; filter: drop-shadow(0 0 30px rgba(168, 85, 247, 0.2));">
-            Ovi Memory</h2>
-        </div>
-        <p class="section-desc rv delay-3" style="margin: 0 auto;">Your unified, local-first database. Save, discover,
-          and interlink files, links, and text notes through visual nodes.</p>
+        <p class="section-desc rv delay-2" style="margin: 0 auto;">The newest product from Ketron Labs: a smart,
+          QR-based dining system for restaurants. Guests scan, order and enjoy, while your team runs a faster,
+          calmer floor.</p>
       </div>
 
-      <!-- Compare Grid -->
-      <div class="compare-container rv">
-        <div class="compare-grid">
-          <div class="compare-card">
-            <h3 class="compare-title">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <circle cx="12" cy="12" r="10"></circle>
-                <line x1="15" y1="9" x2="9" y2="15"></line>
-                <line x1="9" y1="9" x2="15" y2="15"></line>
+      <div class="rh-hero-grid">
+        <div class="rh-icon-panel rv rvl">
+          <img src="12.jpeg" alt="Rihora logo: a serving cloche with a QR code and a heart-shaped fork">
+        </div>
+
+        <div class="rh-details rv rvr">
+          <div class="rh-steps">
+            <span class="rh-step-pill">SCAN</span>
+            <span class="rh-step-pill">ORDER</span>
+            <span class="rh-step-pill">ENJOY</span>
+          </div>
+          <h3>Dining, made <span>effortless</span> with a single scan.</h3>
+          <p class="rh-lead">Rihora puts your restaurant on every guest's phone. Diners scan the QR code on their table,
+            browse the menu and place their order, with no app to install and no waiting to flag down a server.</p>
+
+          <div class="rh-features">
+            <div class="rh-feature">
+              <h4>QR-based ordering</h4>
+              <p>One scan at the table opens your menu and lets guests order right from their phone.</p>
+            </div>
+            <div class="rh-feature">
+              <h4>Built for restaurants</h4>
+              <p>A SaaS platform made for restaurant owners and teams, ready to run from day one.</p>
+            </div>
+            <div class="rh-feature">
+              <h4>Faster service</h4>
+              <p>Orders reach your team instantly, so there is less back-and-forth and shorter waits.</p>
+            </div>
+            <div class="rh-feature">
+              <h4>No app needed</h4>
+              <p>Guests use their phone camera and browser. Nothing to download.</p>
+            </div>
+          </div>
+
+          <div class="rh-ctas">
+            <a href="https://rihora.in" target="_blank" rel="noopener" class="btn-rihora">
+              Visit rihora.in
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
               </svg>
-              Fragmented Notes
-            </h3>
-            <ul class="compare-list">
-              <li>
-                <span class="red-x" style="color:#EF4444;">✕</span>
-                Links, notes, and attachments scattered across platforms.
-              </li>
-              <li>
-                <span class="red-x" style="color:#EF4444;">✕</span>
-                No automatic clustering or semantic searching.
-              </li>
-              <li>
-                <span class="red-x" style="color:#EF4444;">✕</span>
-                Slow extraction time, text queries fail on image files.
-              </li>
-              <li>
-                <span class="red-x" style="color:#EF4444;">✕</span>
-                Data siloed in corporate cloud servers.
-              </li>
-            </ul>
-          </div>
-
-          <div class="compare-vs">VS</div>
-
-          <div class="compare-card premium-new">
-            <h3 class="compare-title">
-              <img src="ovmemlogo.png" alt="" onerror="this.style.display='none'">
-              Ovi Memory
-            </h3>
-            <ul class="compare-list">
-              <li>
-                <span class="green-check" style="color:#A855F7;">✓</span>
-                Centralized knowledge vault indexing assets locally.
-              </li>
-              <li>
-                <span class="green-check" style="color:#A855F7;">✓</span>
-                AI discovers conceptual relationships and links nodes.
-              </li>
-              <li>
-                <span class="green-check" style="color:#A855F7;">✓</span>
-                Single-shortcut global lookup; indexes texts inside PNGs.
-              </li>
-              <li>
-                <span class="green-check" style="color:#A855F7;">✓</span>
-                Zero-knowledge encryption. You own your memory keys.
-              </li>
-            </ul>
+            </a>
+            <span class="rh-url">rihora.in</span>
           </div>
         </div>
       </div>
 
-      <!-- Philosophy quote block -->
-      <div class="philosophy-wrap rv delay-1">
-        <div class="philosophy-box">
-          <p>"We are overloaded with records, but have less access to connections. Ovi Memory transforms folders of
-            loose items into an associative network, acting as an extension of your own mind."</p>
-          <div class="philosophy-quote">
-            — The Ketron Philosophy on Knowledge Management
+      <div class="rh-how">
+        <div class="section-label rv" style="justify-content: center; margin-bottom: 40px;">How it works</div>
+        <div class="rh-how-grid">
+          <div class="rh-how-card rv delay-1">
+            <div class="rh-how-num">1</div>
+            <h4>Scan</h4>
+            <p>Guests scan the Rihora QR code placed on their table.</p>
+          </div>
+          <div class="rh-how-card rv delay-2">
+            <div class="rh-how-num">2</div>
+            <h4>Order</h4>
+            <p>They browse the menu and place their order straight from their phone.</p>
+          </div>
+          <div class="rh-how-card rv delay-3">
+            <div class="rh-how-num">3</div>
+            <h4>Enjoy</h4>
+            <p>The kitchen gets the order, and guests relax and enjoy the meal.</p>
           </div>
         </div>
       </div>
 
-      <!-- Roadmap Timeline -->
-      <div class="roadmap-container">
-        <div class="section-label rv" style="justify-content: center; margin-bottom: 40px;">Roadmap</div>
-        <div class="roadmap-timeline">
-          <div class="roadmap-line"></div>
-
-          <div class="roadmap-step active rv delay-1">
-            <div class="roadmap-dot"></div>
-            <div class="roadmap-card">
-              <div class="roadmap-phase">Phase 01 — Current</div>
-              <h4>Local Vault Core</h4>
-              <ul>
-                <li>Local vector search integration</li>
-                <li>Auto-categorization &amp; tags</li>
-                <li>Markdown document linking</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="roadmap-step next rv delay-2">
-            <div class="roadmap-dot"></div>
-            <div class="roadmap-card">
-              <div class="roadmap-phase">Phase 02 — Upcoming</div>
-              <h4>System Link</h4>
-              <ul>
-                <li>Sandboxed browser extensions</li>
-                <li>Cross-device vector sync</li>
-                <li>Collaborative vault workspaces</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="roadmap-step rv delay-3">
-            <div class="roadmap-dot"></div>
-            <div class="roadmap-card">
-              <div class="roadmap-phase">Phase 03 — Vision</div>
-              <h4>Cognitive Matrix</h4>
-              <ul>
-                <li>Proactive node recommendations</li>
-                <li>Automated synthesis graphs</li>
-                <li>Local LLM context mapping</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Notify Closing -->
-      <div class="om-closing rv">
-        <h3 class="om-closing-title">Be the first to explore <span>Ovi Memory.</span></h3>
-        <p>Subscribe to our announcement channel. No spam, only product updates.</p>
-        <div class="om-closing-input-wrap">
-          <input type="email" placeholder="name@domain.com" id="omEmail">
-          <button class="btn btn-primary" onclick="omNotify(this)">Keep me updated</button>
+      <div class="rh-closing rv">
+        <h3>Bring <span>Rihora</span> to your restaurant.</h3>
+        <p>Rihora is live today. Head to the website to see it in action and get your restaurant set up.</p>
+        <div class="rh-ctas">
+          <a href="https://rihora.in" target="_blank" rel="noopener" class="btn-rihora">Get started at rihora.in</a>
         </div>
       </div>
     </div>
@@ -3675,13 +3801,15 @@
         <div class="download-card editor-dl rv lvr">
           <div>
             <div class="download-header">
-              <img src="ketron2.png" alt="KC Editor" class="download-logo" onerror="this.outerHTML='&lt;div class=&quot;download-logo&quot; style=&quot;font-size: 2rem;&quot;&gt;💻&lt;/div&gt;'">
+              <img src="ketron2.png" alt="KC Editor" class="download-logo"
+                onerror="this.outerHTML='&lt;div class=&quot;download-logo&quot; style=&quot;font-size: 2rem;&quot;&gt;💻&lt;/div&gt;'">
               <div class="download-title-wrap">
                 <h3>Ketron Code Editor</h3>
                 <div class="download-version">v1.0.0 · Stable Release</div>
               </div>
             </div>
-            <p class="download-desc">Lightweight Agentic IDE featuring local Pilot Mode for autonomous coding and Ovius Pulse for interactive visual website building.</p>
+            <p class="download-desc">Lightweight Agentic IDE featuring local Pilot Mode for autonomous coding and Ovius
+              Pulse for interactive visual website building.</p>
             <div class="download-meta">
               <span class="download-tag">🖥️ Windows 10 / 11</span>
               <span class="download-tag">🚀 Pilot Mode Agent</span>
@@ -3699,7 +3827,8 @@
         <div class="download-card browser-dl rv rvr">
           <div>
             <div class="download-header">
-              <img src="no_bg.png" alt="Ovius Browser" class="download-logo" onerror="this.outerHTML='&lt;div class=&quot;download-logo&quot; style=&quot;font-size: 2rem;&quot;&gt;🌐&lt;/div&gt;'">
+              <img src="no_bg.png" alt="Ovius Browser" class="download-logo"
+                onerror="this.outerHTML='&lt;div class=&quot;download-logo&quot; style=&quot;font-size: 2rem;&quot;&gt;🌐&lt;/div&gt;'">
               <div class="download-title-wrap">
                 <h3>Ovius Browser</h3>
                 <div class="download-version">v1.0.0 · Stable Release</div>
@@ -3747,7 +3876,7 @@
           <select id="bugProduct" required="">
             <option value="KC Editor">KC Editor (Ketron Code Editor)</option>
             <option value="Ovius Browser">Ovius Browser</option>
-            <option value="Ovi Memory">Ovi Memory</option>
+            <option value="Rihora">Rihora</option>
             <option value="Website">Website / Infrastructure</option>
           </select>
         </div>
@@ -3802,7 +3931,7 @@
           <select id="featureProduct" required="">
             <option value="KC Editor">KC Editor (Ketron Code Editor)</option>
             <option value="Ovius Browser">Ovius Browser</option>
-            <option value="Ovi Memory">Ovi Memory</option>
+            <option value="Rihora">Rihora</option>
           </select>
         </div>
         <div class="form-group">
@@ -3843,7 +3972,8 @@
   <div class="toast-notif" id="toastBox">
     <div style="font-size: 1.5rem;" id="toastIcon">💡</div>
     <div>
-      <h4 style="font-family: var(--font-display); font-size: 0.8rem; color:#FFFFFF; margin-bottom: 2px;" id="toastTitle">Success</h4>
+      <h4 style="font-family: var(--font-display); font-size: 0.8rem; color:#FFFFFF; margin-bottom: 2px;"
+        id="toastTitle">Success</h4>
       <p style="font-size: 0.72rem; color: var(--text-secondary);" id="toastMessage">Your form has been sent.</p>
     </div>
   </div>
@@ -3879,9 +4009,12 @@
     .services-promo-banner::before {
       content: '';
       position: absolute;
-      top: -1px; left: -1px; right: -1px; bottom: -1px;
+      top: -1px;
+      left: -1px;
+      right: -1px;
+      bottom: -1px;
       border-radius: 24px;
-      background: linear-gradient(135deg, rgba(59,130,246,0.25) 0%, transparent 40%, transparent 60%, rgba(0,217,255,0.15) 100%);
+      background: linear-gradient(135deg, rgba(59, 130, 246, 0.25) 0%, transparent 40%, transparent 60%, rgba(0, 217, 255, 0.15) 100%);
       z-index: 0;
       mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
       -webkit-mask-composite: xor;
@@ -3892,10 +4025,12 @@
     .services-promo-banner::after {
       content: '';
       position: absolute;
-      top: 50%; left: 50%;
+      top: 50%;
+      left: 50%;
       transform: translate(-50%, -50%);
-      width: 600px; height: 300px;
-      background: radial-gradient(ellipse, rgba(59,130,246,0.06) 0%, transparent 70%);
+      width: 600px;
+      height: 300px;
+      background: radial-gradient(ellipse, rgba(59, 130, 246, 0.06) 0%, transparent 70%);
       pointer-events: none;
     }
 
@@ -3913,7 +4048,11 @@
       z-index: 1;
     }
 
-    .services-promo-eyebrow::before { content: '//'; color: #3B82F6; font-weight: bold; }
+    .services-promo-eyebrow::before {
+      content: '//';
+      color: #3B82F6;
+      font-weight: bold;
+    }
 
     .services-promo-title {
       font-family: 'Space Grotesk', sans-serif;
@@ -3961,7 +4100,7 @@
       padding: 12px 22px;
       border-radius: 100px;
       border: 1px solid #2a2a2a;
-      background: rgba(255,255,255,0.02);
+      background: rgba(255, 255, 255, 0.02);
       font-family: 'Space Grotesk', sans-serif;
       font-size: 0.82rem;
       font-weight: 600;
@@ -3970,14 +4109,15 @@
     }
 
     .tier-pill:hover {
-      border-color: rgba(0,217,255,0.3);
-      background: rgba(0,217,255,0.04);
+      border-color: rgba(0, 217, 255, 0.3);
+      background: rgba(0, 217, 255, 0.04);
       color: #fff;
       transform: translateY(-2px);
     }
 
     .tier-pill .tier-dot {
-      width: 8px; height: 8px;
+      width: 8px;
+      height: 8px;
       border-radius: 50%;
       flex-shrink: 0;
     }
@@ -3989,12 +4129,32 @@
       margin-left: 4px;
     }
 
-    .tier-pill.cyan { border-color: rgba(0,217,255,0.2); }
-    .tier-pill.cyan .tier-dot { background: #00D9FF; box-shadow: 0 0 8px #00D9FF; }
-    .tier-pill.purple { border-color: rgba(168,85,247,0.2); }
-    .tier-pill.purple .tier-dot { background: #A855F7; box-shadow: 0 0 8px #A855F7; }
-    .tier-pill.blue { border-color: rgba(59,130,246,0.2); }
-    .tier-pill.blue .tier-dot { background: #3B82F6; box-shadow: 0 0 8px #3B82F6; }
+    .tier-pill.cyan {
+      border-color: rgba(0, 217, 255, 0.2);
+    }
+
+    .tier-pill.cyan .tier-dot {
+      background: #00D9FF;
+      box-shadow: 0 0 8px #00D9FF;
+    }
+
+    .tier-pill.purple {
+      border-color: rgba(168, 85, 247, 0.2);
+    }
+
+    .tier-pill.purple .tier-dot {
+      background: #A855F7;
+      box-shadow: 0 0 8px #A855F7;
+    }
+
+    .tier-pill.blue {
+      border-color: rgba(59, 130, 246, 0.2);
+    }
+
+    .tier-pill.blue .tier-dot {
+      background: #3B82F6;
+      box-shadow: 0 0 8px #3B82F6;
+    }
 
     .services-promo-ctas {
       display: flex;
@@ -4022,12 +4182,12 @@
     .btn-services-cta.primary {
       background: linear-gradient(135deg, #3B82F6 0%, #1d4ed8 100%);
       color: #fff;
-      box-shadow: 0 4px 20px rgba(59,130,246,0.3), 0 0 0 1px rgba(59,130,246,0.2);
+      box-shadow: 0 4px 20px rgba(59, 130, 246, 0.3), 0 0 0 1px rgba(59, 130, 246, 0.2);
     }
 
     .btn-services-cta.primary:hover {
       transform: translateY(-3px);
-      box-shadow: 0 8px 30px rgba(59,130,246,0.45), 0 0 0 1px rgba(59,130,246,0.35);
+      box-shadow: 0 8px 30px rgba(59, 130, 246, 0.45), 0 0 0 1px rgba(59, 130, 246, 0.35);
     }
 
     .btn-services-cta.ghost {
@@ -4037,10 +4197,10 @@
     }
 
     .btn-services-cta.ghost:hover {
-      border-color: rgba(0,217,255,0.3);
+      border-color: rgba(0, 217, 255, 0.3);
       color: #fff;
       transform: translateY(-3px);
-      background: rgba(0,217,255,0.04);
+      background: rgba(0, 217, 255, 0.04);
     }
 
     /* Floating badge bottom-left */
@@ -4068,7 +4228,8 @@
         </h2>
 
         <p class="services-promo-desc">
-          Beyond our open-source tools, Ketron Labs offers bespoke web design and custom software development services. From landing pages to full enterprise systems — crafted with the same precision that drives our own products.
+          Beyond our open-source tools, Ketron Labs offers bespoke web design and custom software development services.
+          From landing pages to full enterprise systems — crafted with the same precision that drives our own products.
         </p>
 
         <div class="services-tier-row">
@@ -4091,7 +4252,9 @@
 
         <div class="services-promo-ctas">
           <a href="services.html" class="btn-services-cta primary">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M5 12h14M12 5l7 7-7 7"></path>
+            </svg>
             Explore Services
           </a>
           <a href="services.html#quote" class="btn-services-cta ghost">
@@ -4122,7 +4285,7 @@
             <li><a href="#products">KC Editor</a></li>
             <li><a href="#products">Ovius Browser</a></li>
             <li><a href="docs.html">Developer Docs</a></li>
-            <li><a href="#ovi-memory">Ovi Memory</a></li>
+            <li><a href="#rihora">Rihora<span class="nav-new-tag">NEW</span></a></li>
             <li><a href="services.html">Services</a></li>
           </ul>
         </div>
@@ -4569,26 +4732,6 @@
         btn.disabled = false;
       }, 1500);
     }
-
-    /* ── OVI MEMORY NOTIFY FORM ── */
-    function omNotify(btn) {
-      const emailInput = document.getElementById('omEmail');
-      const email = emailInput.value.trim();
-      if (!email || !email.includes('@')) {
-        alert('Please enter a valid email address.');
-        return;
-      }
-
-      btn.textContent = '✓ Subscribed';
-      btn.style.background = 'rgba(0, 217, 255, 0.08)';
-      btn.style.borderColor = 'var(--accent-cyan)';
-      btn.style.color = 'var(--accent-cyan)';
-      btn.disabled = true;
-      emailInput.disabled = true;
-      emailInput.style.opacity = '0.5';
-
-      triggerToast('🔔', 'Notification Saved', "We'll email you at " + email + " when Ovi Memory drops.");
-    }
   </script>
 
   <!-- Pilot Mode Terminal Animation -->
@@ -4971,7 +5114,7 @@
       // Start progress timer
       function startTimer() {
         if (progressTimer) clearInterval(progressTimer);
-        
+
         progressTimer = setInterval(() => {
           if (!isPaused) {
             progressTime += 30;
@@ -5104,4 +5247,6 @@
     </div>
   </div>
 
-</body></html>
+</body>
+
+</html>
